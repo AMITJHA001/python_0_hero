@@ -1,0 +1,21 @@
+What are decorators in Python?
+ How do you create a custom decorator?
+ What are generators?
+ What is the difference between yield and return?
+What are iterators and iterables?
+ What is the GIL in Python?
+Difference between multithreading and multiprocessing?
+What is asynchronous programming?
+What is async and await?
+What is the difference between synchronous and asynchronous execution?
+How does memory management work in Python?
+ What is garbage collection?
+What is exception handling?
+ How do custom exceptions work?
+Count the frequency of elements in a list.
+ Find missing numbers from a sequence.
+Find common elements in two lists.
+Sort a list of tuples using a lambda function.
+Fastapi Django difference
+Fastapi project structure
+How to run FastAPI project
