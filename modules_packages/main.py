@@ -1,7 +1,7 @@
 from students import get_class_name, get_student_name
 
 
-print("Class Name:", get_class_name())
+# print("Class Name:", get_class_name())
 print("Student Name:", get_student_name())
 
 # import calculator
