@@ -24,6 +24,6 @@ from itertools import zip_longest
 # for index,i in enumerate(nums):
 #     print(index,i)
 
-string = "Amit"
-string = "R" + string[1:]
-print(string)
+# string = "Amit"
+# string = "R" + string[1:]
+# print(string)

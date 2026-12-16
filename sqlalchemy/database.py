@@ -1,6 +1,7 @@
 import os
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text, URL
+from sqlalchemy.orm import sessionmaker
 
 load_dotenv()
 
@@ -20,7 +21,14 @@ engine = create_engine(
     echo=False
 )
 
+sessionLocal = sessionmaker(bind=engine)
+session = sessionLocal()
 
-# with engine.connect() as connection:
-#     result = connection.execute(text("SELECT current_database()"))
-#     print(result.scalar())
+
+try:
+    with engine.connect() as connection:
+        connection.execute(text('SELECT 1'))
+        print("Database connected successfully!")
+except Exception as e:
+    print(f"Database connection failed: {e}")
+    raise RuntimeError("Unable to connect to database") from e
